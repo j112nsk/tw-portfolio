@@ -18,12 +18,12 @@
 | [**8. Deep Research Agent**](projects/08-Deep-Research-Agent/) | Pet-проект (MVP выпущен) |
 | [**Другие рабочие кейсы**](projects/additional)                                                                                                      |  |
 ### Технический писатель:
-|                                               |
+| Документация:                                              |
 |----------------------------------------------------------------------|
 | [**1. Пользовательские инструкции**](technical-writing/user-guides/) |
 | [**2. Инструкции для инженеров**](technical-writing/support-guides/) |
 | [**3. API документация**](technical-writing/api-documentation/)      |
-| [**4. Комплект документации Job Search CRM**](projects/06-job-search-crm/docs/user-docs/) | Руководство администратора, руководство пользователя, FAQ, глоссарий, стайлгайд, журнал изменений |
+| [**4. Комплект документации Job Search CRM**](projects/06-job-search-crm/docs/user-docs/) |
 | [**5. Комплект документации MeteoHub**](projects/07-MeteoHub/docs/user-docs/) |
 
 ## Обо мне:
